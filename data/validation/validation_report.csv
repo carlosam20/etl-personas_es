@@ -1,0 +1,19 @@
+dataset,check,status,offending_rows,details
+personas_a_es_0500,required_columns,SKIP,0,sin reglas
+personas_a_es_0500,dtypes,SKIP,0,sin reglas
+personas_a_es_0500,not_null,SKIP,0,sin reglas
+personas_a_es_0500,primary_keys,SKIP,0,sin reglas
+personas_a_es_0500,value_ranges,SKIP,0,sin reglas
+personas_a_es_0500,allowed_values,SKIP,0,sin reglas
+personas_b_es_0789,required_columns,SKIP,0,sin reglas
+personas_b_es_0789,dtypes,SKIP,0,sin reglas
+personas_b_es_0789,not_null,SKIP,0,sin reglas
+personas_b_es_0789,primary_keys,SKIP,0,sin reglas
+personas_b_es_0789,value_ranges,SKIP,0,sin reglas
+personas_b_es_0789,allowed_values,SKIP,0,sin reglas
+personas_c_es_0158,required_columns,SKIP,0,sin reglas
+personas_c_es_0158,dtypes,SKIP,0,sin reglas
+personas_c_es_0158,not_null,SKIP,0,sin reglas
+personas_c_es_0158,primary_keys,SKIP,0,sin reglas
+personas_c_es_0158,value_ranges,SKIP,0,sin reglas
+personas_c_es_0158,allowed_values,SKIP,0,sin reglas

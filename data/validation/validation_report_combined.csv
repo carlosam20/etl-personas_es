@@ -1,0 +1,7 @@
+dataset,check,status,offending_rows,details
+__combined__,required_columns,SKIP,0,sin reglas
+__combined__,dtypes,SKIP,0,sin reglas
+__combined__,not_null,SKIP,0,sin reglas
+__combined__,primary_keys,SKIP,0,sin reglas
+__combined__,value_ranges,SKIP,0,sin reglas
+__combined__,allowed_values,SKIP,0,sin reglas
